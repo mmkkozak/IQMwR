@@ -209,9 +209,10 @@ public class ImageQualityRM extends DynamicCommand{
             }
         }
 
-        String tableName = "Results for: reference = '" + referenceImageName + "', test = '" + testImageName + "'";
-        uiService.show(tableName, table);
-        legacyTable.show(tableName);
+//        String tableName = "Results for: reference = '" + referenceImageName + "', test = '" + testImageName + "'";
+//        uiService.show(tableName, table);
+//        legacyTable.show(tableName);
+        legacyTable.show("Results");
 
     }
 
