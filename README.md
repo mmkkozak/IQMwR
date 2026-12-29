@@ -37,3 +37,4 @@ After confirming choices, a few seconds may pass until the result table appears.
 
 You can select all the table fields, copy and paste e.g. to a spreadsheet **or** choose the result table window, than in the ImageJ menu bar "File > Export > Table..." and save it as a .csv file.
 
+<br>*Contact with the author: kmichalina000@gmail.com*
